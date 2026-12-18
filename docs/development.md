@@ -51,4 +51,4 @@ git tag -a v1.0.1 <merge-commit> -m "v1.0.1"
 git push origin v1.0.1
 ```
 
-The tag starts the Release workflow (`.github/workflows/release.yml`). It checks that the tag matches the version in `pyproject.toml`, builds the wheel and the sdist with `uv build`, smoke-tests the wheel and uploads both to PyPI. PyPI accepts the upload through [trusted publishing](https://docs.pypi.org/trusted-publishers/): it trusts this repository's `release.yml` workflow running in the `pypi` environment, so no API token is stored anywhere. A version uploaded to PyPI can never be replaced, only yanked.
+The tag starts the Release workflow (`.github/workflows/release.yml`). It checks that the tagged commit is on `main` and that the tag matches the version in `pyproject.toml`, runs the tests and lint again, builds the wheel and the sdist with `uv build`, smoke-tests the wheel and uploads both to PyPI. PyPI accepts the upload through [trusted publishing](https://docs.pypi.org/trusted-publishers/): it trusts this repository's `release.yml` workflow running in the `pypi` environment, so no API token is stored anywhere. A version uploaded to PyPI can never be replaced, only yanked.
