@@ -12,6 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
+      contents: read # a job's permissions replace the workflow's, so restate it
       id-token: write # trusted publishing: PyPI accepts this workflow's identity, no token needed
     steps:
       - uses: actions/checkout@v7
