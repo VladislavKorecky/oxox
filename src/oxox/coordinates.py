@@ -2,7 +2,7 @@
 
 import re
 
-from ox_zero.game.errors import IllegalMoveError
+from oxox.errors import IllegalMoveError
 
 # A canonical integer: ASCII digits without leading zeros, optionally negative, but not -0.
 _MOVE_PATTERN = re.compile(r"(0|-?[1-9][0-9]*),(0|-?[1-9][0-9]*)")

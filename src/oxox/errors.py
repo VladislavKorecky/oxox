@@ -1,4 +1,4 @@
-"""The game layer's errors, which the CLI maps to its error codes."""
+"""The errors raised for invalid positions and illegal moves."""
 
 
 class InvalidPositionError(ValueError):

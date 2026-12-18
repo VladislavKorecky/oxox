@@ -1,6 +1,6 @@
 # Game model
 
-This document describes OXOX as a formal model: what kind of game it is, how the engine represents it, and what follows from the rules. The rules themselves are in [game rules](game-rules.md). If the two documents ever disagree, the rules take precedence.
+This document describes OXOX as a formal model: what kind of game it is, how `oxox` represents it, and what follows from the rules. The rules themselves are in [game rules](game-rules.md). If the two documents ever disagree, the rules take precedence.
 
 ## Classification
 
@@ -14,7 +14,7 @@ This document describes OXOX as a formal model: what kind of game it is, how the
 
 ## Board size
 
-The engine takes the board size as a parameter `N`, giving an `N × N` board. The default is `12`, and `N ≥ 3` is required. With a smaller board, no line of three cells fits, so every game would be a draw.
+`oxox` takes the board size as a parameter `N`, giving an `N × N` board. The default is `12`, and `N ≥ 3` is required. With a smaller board, no line of three cells fits, so every game would be a draw.
 
 ## Coordinates
 

@@ -4,7 +4,7 @@ import dataclasses
 
 import pytest
 
-from ox_zero.game import (
+from oxox import (
     IllegalMoveError,
     InvalidPositionError,
     Mark,

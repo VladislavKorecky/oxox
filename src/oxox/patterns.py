@@ -1,7 +1,7 @@
 """Pattern detection: three cells in a line reading X O X or O X O."""
 
-from ox_zero.game.coordinates import from_row_col, to_row_col
-from ox_zero.game.marks import Mark
+from oxox.coordinates import from_row_col, to_row_col
+from oxox.marks import Mark
 
 DIRECTIONS = ((0, 1), (1, 0), (1, 1), (1, -1))
 
