@@ -114,7 +114,7 @@ assert SCORE_FOR_X[Result.O_WINS] == -1.0
 
 | Name | What it is |
 |---|---|
-| `Mark` | An `IntEnum`: `EMPTY = 0`, `X = 1`, `O = -1`. Negating a mark gives the opponent's. |
+| `Mark` | An `IntEnum`: `EMPTY = 0`, `X = 1`, `O = -1`. Negating a mark flips its sign: `-Mark.X` equals `Mark.O` as a number, and `Mark(-mark)` turns it back into a `Mark`. |
 | `Result` | An `Enum`: `ONGOING`, `X_WINS`, `O_WINS`, `DRAW`, with the values `"ongoing"`, `"x_wins"`, `"o_wins"` and `"draw"`. |
 | `SCORE_FOR_X` | A finished game's value for X: `+1`, `−1` or `0` (see [scoring](game-model.md#scoring)). |
 
