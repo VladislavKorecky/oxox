@@ -3,10 +3,10 @@
 import math
 from dataclasses import dataclass
 
-from ox_zero.game.coordinates import format_move
-from ox_zero.game.errors import IllegalMoveError, InvalidPositionError
-from ox_zero.game.marks import Mark, Result
-from ox_zero.game.patterns import has_pattern_anywhere, has_pattern_through
+from oxox.coordinates import format_move
+from oxox.errors import IllegalMoveError, InvalidPositionError
+from oxox.marks import Mark, Result
+from oxox.patterns import has_pattern_anywhere, has_pattern_through
 
 MIN_SIZE = 3
 _POSITION_CHARS = {"X": Mark.X, "x": Mark.X, "O": Mark.O, "o": Mark.O, "_": Mark.EMPTY}

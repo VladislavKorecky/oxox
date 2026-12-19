@@ -2,7 +2,7 @@
 
 import pytest
 
-from ox_zero.game import IllegalMoveError, from_row_col, parse_move, to_row_col
+from oxox import IllegalMoveError, from_row_col, parse_move, to_row_col
 
 # --- Coordinates ---------------------------------------------------------------------------
 
