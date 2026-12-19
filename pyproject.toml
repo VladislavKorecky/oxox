@@ -16,7 +16,7 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/VladislavKorecky/oxox"
+Repository = "https://github.com/VladislavKorecky/oxox-lib"
 
 [dependency-groups]
 dev = [
