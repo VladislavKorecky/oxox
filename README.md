@@ -12,7 +12,7 @@ You win by making a **pattern**: three adjacent cells in a straight line (horizo
 . . . . .
 ```
 
-So every mark you place can help either player, and a mark beside an opponent's is both a threat and a gift. A full board without a pattern is a draw. The [rules](https://github.com/VladislavKorecky/oxox-lib/blob/main/docs/game-rules.md) spell it all out.
+So every mark you place can help either player, and a mark beside an opponent's is both a threat and a gift. A full board without a pattern is a draw. Check the [rules](https://github.com/VladislavKorecky/oxox-lib/blob/main/docs/game-rules.md) for more information.
 
 ## Why a library
 Engines, frontends and referees all need the same rules. Writing them into each one invites small disagreements, such as an engine that misses a win a referee sees. `oxox` is the one implementation they share:
