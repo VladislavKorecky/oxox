@@ -51,11 +51,11 @@ assert position.result is Result.O_WINS  # O moved last, so the pattern is O's
 assert to_move(position) is None
 ```
 
-It accepts any board someone could be moving from: at least 3×3, and X with as many marks as O or one more. A board with a pattern is won by whoever moved last; a full board without one is a draw.
+It checks only what it needs: at least 3×3, and X with as many marks as O or one more. Finished boards are accepted, and so are boards that legal play can't produce but that do no harm, such as one with several patterns. A board with a pattern is won by whoever moved last; a full board without one is a draw.
 
 ### Handle mistakes
 
-Bad input raises one of two errors, both `ValueError`s with a message that names the problem:
+`empty_position`, `parse_position`, `parse_move` and `play` check their input against the rules and raise one of two errors, both `ValueError`s with a message that names the problem. `from_row_col` and `to_row_col` only convert, and expect on-board input.
 
 ```python
 from oxox import IllegalMoveError, InvalidPositionError, empty_position, parse_move, parse_position, play
@@ -107,8 +107,8 @@ assert SCORE_FOR_X[Result.O_WINS] == -1.0
 | Name | Returns |
 |---|---|
 | `parse_move(text, n)` | The flat index of a move written `row,col`. Both are canonical decimal integers: ASCII digits, no leading zeros, optionally negative. Raises `IllegalMoveError` for malformed text and off-board cells. |
-| `from_row_col(row, col, n)` | The flat index of an on-board cell. |
-| `to_row_col(move, n)` | The `(row, col)` of a flat index. |
+| `from_row_col(row, col, n)` | The flat index of an on-board cell. Doesn't check that the cell is on the board. |
+| `to_row_col(move, n)` | The `(row, col)` of a flat index. Doesn't check that it is on the board. |
 
 ### Marks, results and scores
 
