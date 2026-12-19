@@ -51,11 +51,11 @@ assert position.result is Result.O_WINS  # O moved last, so the pattern is O's
 assert to_move(position) is None
 ```
 
-It checks only what it needs: at least 3×3, and X with as many marks as O or one more. Finished boards are accepted, and so are boards that legal play can't produce but that do no harm, such as one with several patterns. A board with a pattern is won by whoever moved last; a full board without one is a draw.
+It checks only what it needs: a square number of cells, at least 3×3, and X with as many marks as O or one more. Finished boards are accepted, and so are boards that legal play can't produce but that do no harm, such as two patterns in opposite corners, which no single last move could have made. A board with a pattern is won by whoever moved last; a full board without one is a draw.
 
 ### Handle mistakes
 
-`empty_position`, `parse_position`, `parse_move` and `play` check their input against the rules and raise one of two errors, both `ValueError`s with a message that names the problem. `from_row_col` and `to_row_col` only convert, and expect on-board input.
+Four functions check what they are given and raise one of two errors, both `ValueError`s with a message that names the problem: `empty_position` checks the board size, `parse_position` the cell count and the mark counts, `parse_move` the move text and that the cell is on the board, and `play` that the cell is on the board and empty and that the game hasn't ended. Arguments of the wrong type, or a `Position` built by hand rather than with these functions, aren't checked. `from_row_col` and `to_row_col` only convert, and expect on-board input.
 
 ```python
 from oxox import IllegalMoveError, InvalidPositionError, empty_position, parse_move, parse_position, play
