@@ -1,5 +1,5 @@
 [project]
-name = "oxox"
+name = "oxox-lib"
 version = "1.0.0"
 description = "The rules of OXOX as a pure Python library."
 readme = "README.md"
@@ -27,6 +27,9 @@ dev = [
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "oxox"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

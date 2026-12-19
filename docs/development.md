@@ -36,7 +36,7 @@ GitHub Actions runs the tests on Linux and macOS, plus lint and a format check, 
 
 ## Releases
 
-`oxox` is published on [PyPI](https://pypi.org/project/oxox/). Releases follow [SemVer](https://semver.org) for the [API](api.md):
+The library is published on PyPI as [`oxox-lib`](https://pypi.org/project/oxox-lib/) and imported as `oxox`. Releases follow [SemVer](https://semver.org) for the [API](api.md):
 
 - **Major:** a breaking change to the API, or a rule change that alters a result for some position.
 - **Minor:** a compatible addition to the API.

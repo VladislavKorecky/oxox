@@ -1,8 +1,8 @@
-# oxox
-The rules of OXOX as a pure Python library: positions, moves, pattern detection and results. Engines and frontends import it, so every program plays by the same rules.
+# oxox-lib
+The rules of OXOX as a pure Python library, imported as `oxox`: positions, moves, pattern detection and results. Engines and frontends import it, so every program plays by the same rules.
 
 ```
-uv add oxox
+uv add oxox-lib
 ```
 
 ```python
